@@ -1,0 +1,165 @@
+fileVersion: 1
+id: 99ced472-a076-4b3c-bba6-281ce99d3d95
+name: STG_PART
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: Part data as defined by TPC-H
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 07fa3ef4-b0ec-4bd7-9156-72b6059219e5
+          stepCounter: 99ced472-a076-4b3c-bba6-281ce99d3d95
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: P_PARTKEY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: fb7012c1-a9a0-4aac-917d-a9d5812b11ae
+                stepCounter: 33bb3a0f-582d-4f90-b101-165a72fc252f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 1eb1f787-e7d3-4e5c-a912-56dee29c60c8
+          stepCounter: 99ced472-a076-4b3c-bba6-281ce99d3d95
+        config: {}
+        dataType: VARCHAR(55)
+        description: ""
+        name: P_NAME
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 4617e33e-ecbd-4023-81ea-8bd197b0c6d1
+                stepCounter: 33bb3a0f-582d-4f90-b101-165a72fc252f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 998f8f1b-6642-4c9f-8b1d-f950c1ae47c6
+          stepCounter: 99ced472-a076-4b3c-bba6-281ce99d3d95
+        config: {}
+        dataType: VARCHAR(25)
+        description: ""
+        name: P_MFGR
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 9940c932-78f9-4cff-9935-95e6e8134ca3
+                stepCounter: 33bb3a0f-582d-4f90-b101-165a72fc252f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: d68b5704-4a54-4a46-b74a-959e00403f99
+          stepCounter: 99ced472-a076-4b3c-bba6-281ce99d3d95
+        config: {}
+        dataType: VARCHAR(10)
+        description: ""
+        name: P_BRAND
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 24742edb-662b-4fe1-8913-3974cea77836
+                stepCounter: 33bb3a0f-582d-4f90-b101-165a72fc252f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 9de0012e-1cd1-4dcd-9dec-78ae06971beb
+          stepCounter: 99ced472-a076-4b3c-bba6-281ce99d3d95
+        config: {}
+        dataType: VARCHAR(25)
+        description: ""
+        name: P_TYPE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 4f63090f-3956-47e9-8257-c9c9de55a6b9
+                stepCounter: 33bb3a0f-582d-4f90-b101-165a72fc252f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 955e4d72-2800-46fc-be75-f9212954e330
+          stepCounter: 99ced472-a076-4b3c-bba6-281ce99d3d95
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: P_SIZE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: c7b2d3b7-3de1-46f4-8c6a-582b3ff5eafa
+                stepCounter: 33bb3a0f-582d-4f90-b101-165a72fc252f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 82283982-3369-4daa-b579-75322bbecb4c
+          stepCounter: 99ced472-a076-4b3c-bba6-281ce99d3d95
+        config: {}
+        dataType: VARCHAR(10)
+        description: ""
+        name: P_CONTAINER
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 49a61af5-3563-4576-b1c3-209d6ce5a506
+                stepCounter: 33bb3a0f-582d-4f90-b101-165a72fc252f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 3ccc5766-6788-4816-9fea-71e026e047a1
+          stepCounter: 99ced472-a076-4b3c-bba6-281ce99d3d95
+        config: {}
+        dataType: NUMBER(12,2)
+        description: ""
+        name: P_RETAILPRICE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: c0acc791-2d25-4983-b3ca-7228ad20ec63
+                stepCounter: 33bb3a0f-582d-4f90-b101-165a72fc252f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 1ebb82ae-22b5-429c-96f5-8317dad67a2a
+          stepCounter: 99ced472-a076-4b3c-bba6-281ce99d3d95
+        config: {}
+        dataType: VARCHAR(23)
+        description: ""
+        name: P_COMMENT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 39937a01-2962-4a3a-be5d-0797161d4b9a
+                stepCounter: 33bb3a0f-582d-4f90-b101-165a72fc252f
+            transform: ""
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases: {}
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: SRC
+            nodeName: PART
+        join:
+          joinCondition: FROM {{ ref('SRC', 'PART') }} "PART"
+        name: STG_PART
+        noLinkRefs: []
+  name: STG_PART
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node
