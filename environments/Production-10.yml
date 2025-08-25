@@ -1,0 +1,14 @@
+fileVersion: 1
+id: "10"
+mappingDefinitions:
+  SRC:
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCH_SF1
+  SRC_CUSTOM:
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCH_SF10
+  TARGET:
+    database: EDW
+    schema: TARGET
+name: Production
+type: Environment
