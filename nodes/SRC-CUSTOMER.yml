@@ -1,5 +1,5 @@
 fileVersion: 1
-id: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+id: d72601c7-4b1f-4243-a525-131c05d89492
 name: CUSTOMER
 operation:
   database: ""
@@ -13,8 +13,8 @@ operation:
           values: []
         appliedColumnTests: {}
         columnReference:
-          columnCounter: 79810f6e-a725-42da-be58-0144a42da357
-          stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+          columnCounter: e1cec6ee-b0eb-4d27-90d1-3c4c05443878
+          stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
         config: {}
         dataType: NUMBER(38,0)
         defaultValue: ""
@@ -32,8 +32,8 @@ operation:
           values: []
         appliedColumnTests: {}
         columnReference:
-          columnCounter: 554be335-ed2f-4989-8146-89161b37f26e
-          stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+          columnCounter: bf6aa2a7-64f8-47f8-80b5-7c2599d768df
+          stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
         config: {}
         dataType: VARCHAR(25)
         defaultValue: ""
@@ -51,8 +51,8 @@ operation:
           values: []
         appliedColumnTests: {}
         columnReference:
-          columnCounter: f420e742-e6bf-4b4e-a495-55a3cd648e8a
-          stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+          columnCounter: 791a13b6-b9ca-42fb-8c86-22f280c3e502
+          stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
         config: {}
         dataType: VARCHAR(40)
         defaultValue: ""
@@ -70,8 +70,8 @@ operation:
           values: []
         appliedColumnTests: {}
         columnReference:
-          columnCounter: 8c373956-b63a-4760-b219-875395a78db1
-          stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+          columnCounter: e33ff229-7566-4b5d-8154-4f11c77407c8
+          stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
         config: {}
         dataType: NUMBER(38,0)
         defaultValue: ""
@@ -89,8 +89,8 @@ operation:
           values: []
         appliedColumnTests: {}
         columnReference:
-          columnCounter: 24d24009-c896-48b6-943d-2d3cf8756c6a
-          stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+          columnCounter: 62208b3a-f06c-4fdd-bfff-85079ba5fcba
+          stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
         config: {}
         dataType: VARCHAR(15)
         defaultValue: ""
@@ -108,8 +108,8 @@ operation:
           values: []
         appliedColumnTests: {}
         columnReference:
-          columnCounter: 1010f68d-4605-464e-b5fe-68775d3051f3
-          stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+          columnCounter: cf76d747-dedf-4650-950f-3ddea6c823b0
+          stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
         config: {}
         dataType: NUMBER(12,2)
         defaultValue: ""
@@ -127,8 +127,8 @@ operation:
           values: []
         appliedColumnTests: {}
         columnReference:
-          columnCounter: 05ce6780-7c72-4acd-8a88-a7d7717de118
-          stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+          columnCounter: 3aea9d4b-0bdf-42a8-a82b-17ee36a76ec5
+          stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
         config: {}
         dataType: VARCHAR(10)
         defaultValue: ""
@@ -146,8 +146,8 @@ operation:
           values: []
         appliedColumnTests: {}
         columnReference:
-          columnCounter: bd032c65-da56-43ff-b601-7f16007f0373
-          stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+          columnCounter: 50928d3c-fd24-47a6-8b9b-7c70ad4856ca
+          stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
         config: {}
         dataType: VARCHAR(117)
         defaultValue: ""

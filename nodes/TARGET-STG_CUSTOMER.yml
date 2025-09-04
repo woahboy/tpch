@@ -1,11 +1,12 @@
 fileVersion: 1
-id: a6125112-e287-451c-bc15-ce1126b4e725
+id: e47ba945-baa4-4e0c-bde7-44fd58493669
 name: STG_CUSTOMER
 operation:
   config:
     insertStrategy: INSERT
     postSQL: ""
     preSQL: ""
+    selectDistinct: true
     testsEnabled: true
     truncateBefore: true
   database: ""
@@ -19,8 +20,8 @@ operation:
     columns:
       - appliedColumnTests: {}
         columnReference:
-          columnCounter: 06b74f30-e4ef-400c-b6a5-57e7622de950
-          stepCounter: a6125112-e287-451c-bc15-ce1126b4e725
+          columnCounter: 02c66488-bacd-4a52-ba75-7ed35dbda55a
+          stepCounter: e47ba945-baa4-4e0c-bde7-44fd58493669
         config: {}
         dataType: NUMBER(38,0)
         description: ""
@@ -28,13 +29,13 @@ operation:
         nullable: false
         sourceColumnReferences:
           - columnReferences:
-              - columnCounter: 79810f6e-a725-42da-be58-0144a42da357
-                stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+              - columnCounter: e1cec6ee-b0eb-4d27-90d1-3c4c05443878
+                stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
             transform: ""
       - appliedColumnTests: {}
         columnReference:
-          columnCounter: 17b9d449-8e07-4c3e-b39a-5b9444ecb131
-          stepCounter: a6125112-e287-451c-bc15-ce1126b4e725
+          columnCounter: 60900936-dc05-4d58-9d69-f0a3b82658b2
+          stepCounter: e47ba945-baa4-4e0c-bde7-44fd58493669
         config: {}
         dataType: VARCHAR(25)
         description: ""
@@ -42,13 +43,13 @@ operation:
         nullable: false
         sourceColumnReferences:
           - columnReferences:
-              - columnCounter: 554be335-ed2f-4989-8146-89161b37f26e
-                stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+              - columnCounter: bf6aa2a7-64f8-47f8-80b5-7c2599d768df
+                stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
             transform: ""
       - appliedColumnTests: {}
         columnReference:
-          columnCounter: a413348c-e43f-46ec-a2b2-a9a06d53a25e
-          stepCounter: a6125112-e287-451c-bc15-ce1126b4e725
+          columnCounter: e41664f2-8dc8-4bcb-bd69-9503207f8bfe
+          stepCounter: e47ba945-baa4-4e0c-bde7-44fd58493669
         config: {}
         dataType: VARCHAR(40)
         description: ""
@@ -56,13 +57,13 @@ operation:
         nullable: false
         sourceColumnReferences:
           - columnReferences:
-              - columnCounter: f420e742-e6bf-4b4e-a495-55a3cd648e8a
-                stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+              - columnCounter: 791a13b6-b9ca-42fb-8c86-22f280c3e502
+                stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
             transform: ""
       - appliedColumnTests: {}
         columnReference:
-          columnCounter: 68e22a08-4271-4da8-868e-28b574c89737
-          stepCounter: a6125112-e287-451c-bc15-ce1126b4e725
+          columnCounter: 99e3dd95-d51b-4b7e-8ae7-27cba544a135
+          stepCounter: e47ba945-baa4-4e0c-bde7-44fd58493669
         config: {}
         dataType: VARCHAR(15)
         description: ""
@@ -70,13 +71,13 @@ operation:
         nullable: false
         sourceColumnReferences:
           - columnReferences:
-              - columnCounter: 24d24009-c896-48b6-943d-2d3cf8756c6a
-                stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+              - columnCounter: 62208b3a-f06c-4fdd-bfff-85079ba5fcba
+                stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
             transform: ""
       - appliedColumnTests: {}
         columnReference:
-          columnCounter: 8596ca2a-b2f0-4fd5-8247-76d209c11363
-          stepCounter: a6125112-e287-451c-bc15-ce1126b4e725
+          columnCounter: 1767111b-dac6-444d-820a-2a5691d4c6d6
+          stepCounter: e47ba945-baa4-4e0c-bde7-44fd58493669
         config: {}
         dataType: NUMBER(12,2)
         description: ""
@@ -84,13 +85,13 @@ operation:
         nullable: false
         sourceColumnReferences:
           - columnReferences:
-              - columnCounter: 1010f68d-4605-464e-b5fe-68775d3051f3
-                stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+              - columnCounter: cf76d747-dedf-4650-950f-3ddea6c823b0
+                stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
             transform: ""
       - appliedColumnTests: {}
         columnReference:
-          columnCounter: b08b1361-fc01-4976-abf6-55cdc010fbb8
-          stepCounter: a6125112-e287-451c-bc15-ce1126b4e725
+          columnCounter: a26d1aa2-2188-4511-8443-1d91f821d2fb
+          stepCounter: e47ba945-baa4-4e0c-bde7-44fd58493669
         config: {}
         dataType: VARCHAR(10)
         description: ""
@@ -98,13 +99,13 @@ operation:
         nullable: true
         sourceColumnReferences:
           - columnReferences:
-              - columnCounter: 05ce6780-7c72-4acd-8a88-a7d7717de118
-                stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+              - columnCounter: 3aea9d4b-0bdf-42a8-a82b-17ee36a76ec5
+                stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
             transform: ""
       - appliedColumnTests: {}
         columnReference:
-          columnCounter: 67902a99-98d8-4a5d-b0d7-90e9ebbc24b8
-          stepCounter: a6125112-e287-451c-bc15-ce1126b4e725
+          columnCounter: a83389e5-090a-4cb7-920f-262fafda3f3e
+          stepCounter: e47ba945-baa4-4e0c-bde7-44fd58493669
         config: {}
         dataType: VARCHAR(10)
         description: ""
@@ -112,13 +113,13 @@ operation:
         nullable: true
         sourceColumnReferences:
           - columnReferences:
-              - columnCounter: 05ce6780-7c72-4acd-8a88-a7d7717de118
-                stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+              - columnCounter: 3aea9d4b-0bdf-42a8-a82b-17ee36a76ec5
+                stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
             transform: CASE WHEN "CUSTOMER"."C_ACCTBAL" > 5000 AND "CUSTOMER"."C_MKTSEGMENT" IN ('BUILDING', 'HOUSEHOLD') THEN 'High' ELSE 'Low' END
       - appliedColumnTests: {}
         columnReference:
-          columnCounter: 3f254e68-c3f2-4fa8-a49d-3454985e87eb
-          stepCounter: a6125112-e287-451c-bc15-ce1126b4e725
+          columnCounter: 9f81e436-b8e2-47e1-a871-a82ef858e268
+          stepCounter: e47ba945-baa4-4e0c-bde7-44fd58493669
         config: {}
         dataType: VARCHAR(117)
         description: ""
@@ -126,13 +127,13 @@ operation:
         nullable: true
         sourceColumnReferences:
           - columnReferences:
-              - columnCounter: bd032c65-da56-43ff-b601-7f16007f0373
-                stepCounter: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
+              - columnCounter: 50928d3c-fd24-47a6-8b9b-7c70ad4856ca
+                stepCounter: d72601c7-4b1f-4243-a525-131c05d89492
             transform: ""
       - appliedColumnTests: {}
         columnReference:
-          columnCounter: 87ff26f3-ce6f-497e-8dd2-f27b77fefb8d
-          stepCounter: a6125112-e287-451c-bc15-ce1126b4e725
+          columnCounter: 469d11d7-233f-48e6-b29d-8f6c30086185
+          stepCounter: e47ba945-baa4-4e0c-bde7-44fd58493669
         config: {}
         dataType: VARCHAR(25)
         description: ""
@@ -140,13 +141,13 @@ operation:
         nullable: false
         sourceColumnReferences:
           - columnReferences:
-              - columnCounter: b99e4aed-dff1-40a7-bb5c-0a0ef47d5ca4
-                stepCounter: 9619e7fe-8c23-49ec-8468-0d4b7ea5b85b
+              - columnCounter: e52639cb-f62d-49f9-b264-190d3ae6e8d1
+                stepCounter: 1a961cfa-4fd8-4f19-ae7d-9ed0478bcb0f
             transform: ""
       - appliedColumnTests: {}
         columnReference:
-          columnCounter: 611999b0-209c-4736-b6b3-a94142c5693d
-          stepCounter: a6125112-e287-451c-bc15-ce1126b4e725
+          columnCounter: 5c519f48-d739-4cb2-9913-45b48c46eaff
+          stepCounter: e47ba945-baa4-4e0c-bde7-44fd58493669
         config: {}
         dataType: VARCHAR(152)
         description: ""
@@ -154,13 +155,13 @@ operation:
         nullable: true
         sourceColumnReferences:
           - columnReferences:
-              - columnCounter: f1811fe6-0828-4f04-9baa-fd8da2047288
-                stepCounter: 9619e7fe-8c23-49ec-8468-0d4b7ea5b85b
+              - columnCounter: 549f9f14-14f1-4af8-9d77-92f8f951c720
+                stepCounter: 1a961cfa-4fd8-4f19-ae7d-9ed0478bcb0f
             transform: ""
       - appliedColumnTests: {}
         columnReference:
-          columnCounter: a0a536a3-e82b-40e5-bffd-67d252e37b6a
-          stepCounter: a6125112-e287-451c-bc15-ce1126b4e725
+          columnCounter: 26f37e61-6060-4163-8934-32e2c9412bb9
+          stepCounter: e47ba945-baa4-4e0c-bde7-44fd58493669
         config: {}
         dataType: VARCHAR(25)
         description: ""
@@ -168,13 +169,13 @@ operation:
         nullable: false
         sourceColumnReferences:
           - columnReferences:
-              - columnCounter: 6813dab6-c709-4acf-9d21-ea6f52c24a23
-                stepCounter: 65a40227-f130-430e-96d7-53ad879fe4d8
+              - columnCounter: 2afc9800-391d-480d-8738-56daa54485e1
+                stepCounter: e30093b1-1396-43d3-ba20-564052b3676b
             transform: ""
       - appliedColumnTests: {}
         columnReference:
-          columnCounter: 1f257ff1-206c-43f2-9a27-50b560e4f6c8
-          stepCounter: a6125112-e287-451c-bc15-ce1126b4e725
+          columnCounter: 790814b8-e34d-45b5-aed2-aadee88a0b7b
+          stepCounter: e47ba945-baa4-4e0c-bde7-44fd58493669
         config: {}
         dataType: VARCHAR(152)
         description: ""
@@ -182,16 +183,16 @@ operation:
         nullable: true
         sourceColumnReferences:
           - columnReferences:
-              - columnCounter: 49967a0f-d91e-42c5-aa21-3f70a1997b3a
-                stepCounter: 65a40227-f130-430e-96d7-53ad879fe4d8
+              - columnCounter: 75a729b4-ad38-44ce-ba67-8e1ccabe517a
+                stepCounter: e30093b1-1396-43d3-ba20-564052b3676b
             transform: ""
     cteString: ""
     enabledColumnTestIDs: []
     sourceMapping:
       - aliases:
-          CUSTOMER: 6f5aa6ee-666e-4c07-946a-0df20b46eeef
-          NATION: 9619e7fe-8c23-49ec-8468-0d4b7ea5b85b
-          REGION: 65a40227-f130-430e-96d7-53ad879fe4d8
+          CUSTOMER: d72601c7-4b1f-4243-a525-131c05d89492
+          NATION: 1a961cfa-4fd8-4f19-ae7d-9ed0478bcb0f
+          REGION: e30093b1-1396-43d3-ba20-564052b3676b
         customSQL:
           customSQL: ""
         dependencies:
@@ -213,7 +214,7 @@ operation:
   name: STG_CUSTOMER
   overrideSQL: false
   schema: ""
-  sqlType: Stage
+  sqlType: "2"
   type: sql
   version: 1
 type: Node

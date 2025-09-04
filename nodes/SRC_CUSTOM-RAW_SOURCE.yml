@@ -1,0 +1,35 @@
+fileVersion: 1
+id: 20430b61-c970-4b7e-9e50-1d9332868ba6
+name: RAW_SOURCE
+operation:
+  database: ""
+  deployEnabled: true
+  description: ""
+  locationName: SRC_CUSTOM
+  metadata:
+    columns:
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 1a5c674b-d8d6-452c-be4e-302839976dc9
+          stepCounter: 20430b61-c970-4b7e-9e50-1d9332868ba6
+        config: {}
+        dataType: VARIANT
+        defaultValue: ""
+        description: ""
+        name: SRC
+        nullable: true
+        primaryKey: false
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+        transform: ""
+        uniqueKey: false
+  name: RAW_SOURCE
+  schema: ""
+  sqlType: Source
+  type: sourceInput
+  version: 1
+type: Node

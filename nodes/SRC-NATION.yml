@@ -1,5 +1,5 @@
 fileVersion: 1
-id: 9619e7fe-8c23-49ec-8468-0d4b7ea5b85b
+id: 1a961cfa-4fd8-4f19-ae7d-9ed0478bcb0f
 name: NATION
 operation:
   database: ""
@@ -13,8 +13,8 @@ operation:
           values: []
         appliedColumnTests: {}
         columnReference:
-          columnCounter: b5779676-8ff2-46c9-bb3b-addf671041b3
-          stepCounter: 9619e7fe-8c23-49ec-8468-0d4b7ea5b85b
+          columnCounter: 76757e57-f23f-42bf-9922-039370d2080c
+          stepCounter: 1a961cfa-4fd8-4f19-ae7d-9ed0478bcb0f
         config: {}
         dataType: NUMBER(38,0)
         defaultValue: ""
@@ -32,8 +32,8 @@ operation:
           values: []
         appliedColumnTests: {}
         columnReference:
-          columnCounter: b99e4aed-dff1-40a7-bb5c-0a0ef47d5ca4
-          stepCounter: 9619e7fe-8c23-49ec-8468-0d4b7ea5b85b
+          columnCounter: e52639cb-f62d-49f9-b264-190d3ae6e8d1
+          stepCounter: 1a961cfa-4fd8-4f19-ae7d-9ed0478bcb0f
         config: {}
         dataType: VARCHAR(25)
         defaultValue: ""
@@ -51,8 +51,8 @@ operation:
           values: []
         appliedColumnTests: {}
         columnReference:
-          columnCounter: 452d4ba5-f57d-4909-8c08-7bc0bf40089c
-          stepCounter: 9619e7fe-8c23-49ec-8468-0d4b7ea5b85b
+          columnCounter: f54af7dd-7202-48ec-b500-1ce089fa2024
+          stepCounter: 1a961cfa-4fd8-4f19-ae7d-9ed0478bcb0f
         config: {}
         dataType: NUMBER(38,0)
         defaultValue: ""
@@ -70,8 +70,8 @@ operation:
           values: []
         appliedColumnTests: {}
         columnReference:
-          columnCounter: f1811fe6-0828-4f04-9baa-fd8da2047288
-          stepCounter: 9619e7fe-8c23-49ec-8468-0d4b7ea5b85b
+          columnCounter: 549f9f14-14f1-4af8-9d77-92f8f951c720
+          stepCounter: 1a961cfa-4fd8-4f19-ae7d-9ed0478bcb0f
         config: {}
         dataType: VARCHAR(152)
         defaultValue: ""

@@ -1,40 +1,31 @@
 config:
   entities:
     nodeTypes:
-      "298":
+      "261":
         defaultStorageLocation: null
         isDisabled: false
-      "299":
+      "262":
         defaultStorageLocation: null
         isDisabled: false
-      "302":
+      "271":
         defaultStorageLocation: null
         isDisabled: false
-      "303":
+      "279":
         defaultStorageLocation: null
         isDisabled: false
-      "323":
+      "337":
         defaultStorageLocation: null
         isDisabled: false
-      "324":
+      "429":
         defaultStorageLocation: null
         isDisabled: false
-      "327":
-        defaultStorageLocation: null
-        isDisabled: false
-      "346":
-        defaultStorageLocation: null
-        isDisabled: false
-      "347":
-        defaultStorageLocation: null
-        isDisabled: false
-      "372":
+      "499":
         defaultStorageLocation: null
         isDisabled: false
   packageVariables: ""
 fileVersion: 1
-id: "@coalesce/snowflake/external-data-package"
-name: External
-packageID: "@coalesce/snowflake/external-data-package"
-releaseID: aca03ab7-7129-4d1c-85f8-0ac8d5a05174
+id: "@coalesce/snowflake/cortex"
+name: Cortex
+packageID: "@coalesce/snowflake/cortex"
+releaseID: 11b0cdb6-3f15-4af2-9f4b-13a90d6093cf
 type: Package
